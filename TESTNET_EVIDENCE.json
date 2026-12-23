@@ -1,0 +1,31 @@
+{
+  "network": "testnet",
+  "source_account": "GA4ZNMBVYFZ4U6YCHYPLGWW4TDMOSBAFJK7PO6J74YWYOVCGCBI5L7NP",
+  "dest_account": "GC3UAZVXFNN2YBIOCXX6JLGQAEGFX22D6YR2NI7HQ74BRJH6ABYSFUS6",
+  "payments": [
+    {
+      "memo": "PAY-001",
+      "amount_xlm": "12.5",
+      "tx_hash": "35a5ab93f3ee1480861dfd63667af8984e635ee568f578c5ed1c9f7b85b55eb8",
+      "ledger": 6403668
+    },
+    {
+      "memo": "PAY-002",
+      "amount_xlm": "4",
+      "tx_hash": "aee4739e3acc2b63607689ca620272a2edabbcc6eb38b1b61ba98b7aa468c780",
+      "ledger": 6403676
+    },
+    {
+      "memo": "PAY-003",
+      "amount_xlm": "3",
+      "tx_hash": "5bdedf375184a5e76677a68ecd7efea01fca5322776b29e8cdab2d2c4e334807",
+      "ledger": 6403680
+    },
+    {
+      "memo": "PAY-004",
+      "amount_xlm": "2",
+      "tx_hash": "87017b204504bb15ad7febdbf7a47baf18196d533cedefbfa25828978bc0b637",
+      "ledger": 6403683
+    }
+  ]
+}
